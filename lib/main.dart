@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
+import 'package:google_fonts/google_fonts.dart';
 import 'dashboard_screen.dart';
+import 'theme_colors.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -32,9 +34,9 @@ class ClimatizadorApp extends StatelessWidget {
     return MaterialApp(
       title: 'Climatizador Inteligente',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        brightness: Brightness.dark, // Estilo Streetwear/Dark moderno para la interfaz
-        primarySwatch: Colors.orange,
+      theme: ThemeData.dark().copyWith(
+        scaffoldBackgroundColor: AppColors.bgDark,
+        textTheme: GoogleFonts.outfitTextTheme(ThemeData.dark().textTheme),
       ),
       home: const DashboardScreen(),
     );
