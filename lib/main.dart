@@ -2,14 +2,15 @@ import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'dashboard_screen.dart';
+import 'dashboard_watch.dart';
 import 'theme_colors.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   
-  // Inicializa Firebase de forma nativa en tu dispositivo
+  // Inicializa Firebase de forma nativa en el dispositivo
  // await Firebase.initializeApp();
- // Inicialización con configuración explícita para Flutter Web
+ // Inicialización con configuración explícita para Flutter Web esto solo era en la web 
   await Firebase.initializeApp(
     options: const FirebaseOptions(
       apiKey: "AIzaSyBiMlMsrYWp7H0cx9A1_l6d-3i3on7V2wk",
@@ -38,7 +39,7 @@ class ClimatizadorApp extends StatelessWidget {
         scaffoldBackgroundColor: AppColors.bgDark,
         textTheme: GoogleFonts.outfitTextTheme(ThemeData.dark().textTheme),
       ),
-      home: const DashboardScreen(),
+      home: const DashboardWatch(), // Abre la versión del Smartwatch
     );
   }
 }

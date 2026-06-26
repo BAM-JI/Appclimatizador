@@ -12,6 +12,7 @@ class DashboardScreen extends StatefulWidget {
 
 class _DashboardScreenState extends State<DashboardScreen> {
   final DatabaseReference _dbRef = FirebaseDatabase.instance.ref().child('dispositivo_esp32');
+  
 
   @override
   Widget build(BuildContext context) {
