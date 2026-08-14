@@ -1,3 +1,9 @@
+# Python (asistente de voz)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
 # Miscellaneous
 *.class
 *.log
