@@ -44,9 +44,9 @@ class ClimatizadorApp extends StatelessWidget {
       // =========================================================================
       // 🕹️ MENÚ DE SELECCIÓN DE PLATAFORMA (Intercambia el "home" según tu prueba)
       // =========================================================================
-      home: const DashboardTV(),      // <--- ACTIVADO AHORA PARA SMART TV 📺
+      // home: const DashboardTV(),      // <--- ACTIVAR PARA SMART TV 📺
       // home: const DashboardWatch(),   // <--- ACTIVAR PARA EL RELOJ (WEAR OS) ⌚
-      // home: const DashboardScreen(),  // <--- ACTIVAR PARA EL CELULAR (SMARTPHONE) 📱
+      home: const DashboardScreen(),  // <--- ACTIVADO PARA EL CELULAR (SMARTPHONE) 📱
     );
   }
 }

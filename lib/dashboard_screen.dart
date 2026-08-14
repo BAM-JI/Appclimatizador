@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:firebase_database/firebase_database.dart';
 import 'theme_colors.dart';
 import 'custom_widgets.dart';
+import 'asistente_panel.dart';
 
 class DashboardScreen extends StatefulWidget {
   const DashboardScreen({super.key});
@@ -60,6 +61,8 @@ class _DashboardScreenState extends State<DashboardScreen> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
+                AsistenteVozPanel(dbRef: _dbRef),
+                const SizedBox(height: 24),
                 // --- BANNER DE ALERTA CRÍTICA ---
                 if (estado == 'ERROR' || temperatura > 40.0)
                   Container(
